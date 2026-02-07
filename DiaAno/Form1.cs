@@ -42,21 +42,21 @@ namespace DiaAno
             {
                 fecha = calcularDiaMes(dia, 59);
             }
-            else if (dia < 122)
+            else if (dia < 121)
             {
                 fecha = calcularDiaMes(dia, 90);
             }
             else if (dia < 152)
             {
-                fecha = calcularDiaMes(dia, 121);
+                fecha = calcularDiaMes(dia, 120);
             }
-            else if (dia < 183)
+            else if (dia < 182)
             {
                 fecha = calcularDiaMes(dia, 151);
             }
             else if (dia < 213)
             {
-                fecha = calcularDiaMes(dia, 182);
+                fecha = calcularDiaMes(dia, 181);
             }
             else if (dia < 244)
             {
@@ -104,13 +104,13 @@ namespace DiaAno
                 case 90:
                     diaMes = "Abril " + tmp;
                     break;
-                case 121:
+                case 120:
                     diaMes = "Mayo " + tmp;
                     break;
                 case 151:
                     diaMes = "Junio " + tmp;
                     break;
-                case 182:
+                case 181:
                     diaMes = "Julio " + tmp;
                     break;
                 case 212:
@@ -224,14 +224,20 @@ namespace DiaAno
                     return "Dia de la candelaria";
                 case 36:
                     return "Aniversario de la constitucion de 1917";
+                case 55:
+                    return "Dia de la bandera";
                 case 80:
                     return "Natalicio de Benito Juarez";
                 case 106:
                     return "Jueves santo";
                 case 107:
                     return "Viernes santo";
+                case 120:
+                    return "Dia del nino";
                 case 121:
                     return "Dia del trabajo";
+                case 130:
+                    return "Dia de la madre";
                 case 259:
                     return "Aniversario de la Independencia de Mexico";
                 case 295:
@@ -249,5 +255,6 @@ namespace DiaAno
 
             }
         }
+
     }
 }
